@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>114-2高三科技應用專題作品集-31012李宗寰</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&display=swap');
+        
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: #f4f7f6;
+            color: #4a5568;
+            overflow-x: hidden;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+        }
+
+        .sidebar-item {
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border-left: 4px solid transparent;
+        }
+
+        .sidebar-item:hover, .sidebar-item.active {
+            background: #e2e8f0;
+            border-left: 4px solid #8e9aaf;
+            padding-left: 1.5rem;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, #a8dadc 0%, #457b9d 100%);
+        }
+
+        .hidden-content { display: none; }
+        
+        /* 故事進場動畫 */
+        #intro-overlay {
+            position: fixed;
+            inset: 0;
+            background: #1d3557;
+            z-index: 100;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            transition: opacity 1s ease;
+        }
+
+        iframe {
+            width: 100%;
+            height: 500px;
+            border-radius: 12px;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+<div id="intro-overlay">
+    <div class="text-center animate__animated animate__fadeIn">
+        <h2 class="text-3xl mb-4 tracking-widest">從 0 到 1 的數位旅程</h2>
+        <p class="text-lg text-blue-100 opacity-80">這不僅是作品的堆疊，更是創意的探索...</p>
+        <button onclick="enterSite()" class="mt-8 px-8 py-2 border border-white hover:bg-white hover:text-blue-900 transition duration-300">開啟歷程檔案</button>
+    </div>
+</div>
+
+<div class="min-h-screen flex flex-col">
+    <header class="hero-gradient text-white p-8 shadow-lg relative overflow-hidden">
+        <div class="relative z-10 animate__animated animate__fadeInDown">
+            <h1 class="text-2xl md:text-4xl font-bold tracking-tight">114-2高三科技應用專題作品集</h1>
+            <p class="mt-2 opacity-90 text-sm md:text-base">學生：31012 李宗寰</p>
+        </div>
+        <div class="absolute right-0 bottom-0 opacity-10 text-8xl font-black -mb-4 mr-4">PORTFOLIO</div>
+    </header>
+
+    <div class="flex flex-1 flex-col md:flex-row">
+        <nav class="w-full md:w-64 bg-white p-6 border-r border-gray-100">
+            <h3 class="text-gray-400 text-xs font-bold uppercase tracking-widest mb-6">目錄導覽</h3>
+            <ul class="space-y-4">
+                <li onclick="showContent('game1', this)" class="sidebar-item active p-3 rounded">網頁遊戲 1</li>
+                <li onclick="showContent('game2', this)" class="sidebar-item p-3 rounded">網頁遊戲 2</li>
+                <li onclick="showContent('3d-art', this)" class="sidebar-item p-3 rounded">3D 作品集</li>
+                <li onclick="showContent('reflection', this)" class="sidebar-item p-3 rounded">學習反思與總結</li>
+            </ul>
+        </nav>
+
+        <main class="flex-1 p-6 md:p-12 overflow-y-auto">
+            
+            <section id="game1" class="content-section animate__animated animate__fadeInUp">
+                <div class="glass-card p-8">
+                    <div class="flex justify-between items-start mb-6">
+                        <h2 class="text-3xl font-bold text-gray-700">監獄迷宮：特種行動</h2>
+                        <span class="bg-blue-100 text-blue-600 text-xs px-3 py-1 rounded-full">AI Web Game</span>
+                    </div>
+                    <div class="mb-6 rounded-xl overflow-hidden shadow-inner bg-gray-50">
+                        <iframe src="https://ang00964.github.io/game/ai_studio_code_(8).html"></iframe>
+                    </div>
+                    <div class="bg-blue-50 p-6 rounded-lg border-l-4 border-blue-400">
+                        <h4 class="font-bold mb-2 flex items-center">
+                            💡 創作心得 <span onclick="alert('提示：這是我第一次運用 AI 協助除錯，速度提升了三倍！')" class="ml-2 cursor-pointer text-xs bg-white px-2 py-1 rounded shadow-sm text-blue-500">點我看亮點</span>
+                        </h4>
+                        <p class="leading-relaxed">我覺得用 AI 來做網頁小遊戲真的超方便。以前如果想做一個小遊戲，常常要自己慢慢寫程式碼，還要一直除錯，遇到問題還要上網查資料。但現在有了 AI 之後，只要把自己的想法講清楚，AI 就可以幫我把基本的程式碼生出來，甚至還能幫忙修改錯誤，讓整個過程變得輕鬆很多。</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="game2" class="content-section hidden-content animate__animated animate__fadeInUp">
+                <div class="glass-card p-8">
+                    <h2 class="text-3xl font-bold text-gray-700 mb-6">監獄迷宮：特種行動 (進階版)</h2>
+                    <div class="mb-6 rounded-xl overflow-hidden shadow-inner">
+                        <iframe src="https://ang00964.github.io/game/ai_studio_code_(8).html"></iframe>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-6 text-sm">
+                        <div class="bg-white p-5 rounded-lg border border-gray-100 shadow-sm">
+                            <h4 class="font-bold text-gray-500 mb-2 uppercase">技術亮點</h4>
+                            <p>此作品難點在於迷宮路徑與敵方偵查邏輯的自動生成，透過 AI 反覆修訂提示詞才達到理想效果。</p>
+                        </div>
+                        <div class="bg-gray-800 text-white p-5 rounded-lg shadow-sm">
+                            <h4 class="font-bold text-blue-300 mb-2 uppercase">提示詞工程</h4>
+                            <p class="opacity-80">透過精準描述「敵方視線範圍」與「障礙物判定」，實現了動態生成的隨機關卡。</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="3d-art" class="content-section hidden-content animate__animated animate__fadeInUp">
+                <div class="glass-card p-8">
+                    <div class="flex flex-col md:flex-row gap-8">
+                        <div class="w-full md:w-1/2">
+                            <h2 class="text-3xl font-bold text-gray-700 mb-2">寶怪吊飾</h2>
+                            <p class="text-gray-500 mb-6">一個與愛好結合的背包吊飾創作</p>
+                            <div class="bg-pink-50 p-6 rounded-lg mb-4">
+                                <h4 class="font-bold mb-2">創作心得</h4>
+                                <p>這個作品是使用 Monster Mash 完成的，因為我很喜歡「寶怪」這個韓國團體，所以就拿了這個怪獸娃娃來做。</p>
+                            </div>
+                            <a href="https://ang00964.github.io/3d/" target="_blank" class="inline-block bg-gray-700 text-white px-6 py-2 rounded-lg hover:bg-gray-900 transition">查看作品連結</a>
+                        </div>
+                        <div class="w-full md:w-1/2 bg-gray-100 rounded-xl flex items-center justify-center min-h-[300px]">
+                            <p class="text-gray-400 italic">3D 模型預覽區域</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="reflection" class="content-section hidden-content animate__animated animate__fadeInUp">
+                <div class="glass-card p-8">
+                    <h2 class="text-3xl font-bold text-gray-700 mb-8">學習反思與總結</h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+                        <div class="border p-4 rounded-lg flex items-center space-x-4">
+                            <span class="text-2xl">🧊</span>
+                            <div><p class="text-xs text-gray-400 font-bold">Part 1</p><p class="font-medium">Monster Mash & Polycam 3D 建模</p></div>
+                        </div>
+                        <div class="border p-4 rounded-lg flex items-center space-x-4">
+                            <span class="text-2xl">🤖</span>
+                            <div><p class="text-xs text-gray-400 font-bold">Part 2</p><p class="font-medium">Google AI Studio 網頁遊戲開發</p></div>
+                        </div>
+                        <div class="border p-4 rounded-lg flex items-center space-x-4">
+                            <span class="text-2xl">☁️</span>
+                            <div><p class="text-xs text-gray-400 font-bold">Part 3</p><p class="font-medium">GitHub Pages 網站部署上傳</p></div>
+                        </div>
+                        <div class="border p-4 rounded-lg flex items-center space-x-4">
+                            <span class="text-2xl">💎</span>
+                            <div><p class="text-xs text-gray-400 font-bold">Part 4</p><p class="font-medium">Gemini 生成學習成果首頁</p></div>
+                        </div>
+                    </div>
+
+                    <div class="prose max-w-none text-gray-600 leading-loose">
+                        <p class="bg-gray-50 p-6 rounded-xl italic">
+                            「在這次學習歷程中，我透過3D影像建構與AI網頁遊戲設計，體會到設計與科技交織的可能性。從多角度觀察物件、反覆修正影像細節，到運用AI生成與優化程式，我逐漸理解『完整呈現』背後的邏輯與美感。這不僅是技術的累積，更是對形式與創意的探索，也讓我更確立未來朝設計領域發展的方向。」
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+</div>
+
+<script>
+    // 進入網頁
+    function enterSite() {
+        document.getElementById('intro-overlay').style.opacity = '0';
+        setTimeout(() => {
+            document.getElementById('intro-overlay').style.display = 'none';
+        }, 1000);
+    }
+
+    // 切換選單
+    function showContent(id, element) {
+        // 隱藏所有區塊
+        document.querySelectorAll('.content-section').forEach(section => {
+            section.classList.add('hidden-content');
+        });
+        
+        // 顯示目標區塊
+        const target = document.getElementById(id);
+        target.classList.remove('hidden-content');
+        
+        // 更新選單樣式
+        document.querySelectorAll('.sidebar-item').forEach(item => {
+            item.classList.remove('active');
+        });
+        element.classList.add('active');
+    }
+</script>
+
+</body>
+</html>
